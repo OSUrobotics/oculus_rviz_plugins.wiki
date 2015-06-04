@@ -8,7 +8,7 @@
 
      `git clone https://github.com/OSUrobotics/oculus_rviz_plugins.git`
 
-* Clone the package which it builds off of, ros_ovr_sdk, as well.
+* Clone the package which it builds off of, [ros_ovr_sdk](https://github.com/OSUrobotics/ros_ovr_sdk), as well.
 
      `git clone https://github.com/OSUrobotics/ros_ovr_sdk` 
 
