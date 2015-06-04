@@ -51,7 +51,7 @@
 
 * If the plugin fails to load, check the log. Otherwise, move to the next step.
 
-* Set the OVR down facing forward in view of the camera.
+* Set the Oculus Rift down facing forward in view of the camera.
 
 * Check the option 'Render to Oculus'. This will create a new display in the viewing area of the Oculus 
 Rift.
