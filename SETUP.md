@@ -2,7 +2,7 @@
 
 * Create or use an existing workspace to use the plugins with, such as ~/indigo_ws.
 
-* In a terminal, move to the above workspace's src folder and clone [[https://github.com/OSURobotics/oculus_rviz_plugins|OSU Robotics' branch of oculus_rviz_plugins]] into it.
+* In a terminal, move to the above workspace's src folder and clone [OSU Robotics' branch of oculus_rviz_plugins] (https://github.com/OSURobotics/oculus_rviz_plugins) into it.
 
      `cd ~/indigo_ws/src`
 
