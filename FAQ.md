@@ -4,9 +4,9 @@ Yes; this package was explicitly designed for the DK2.
 
 ## Does this still work with the DK1?
 
-Unfortunately not. Due to an undisclosed issue, it does not resolve.
+Unfortunately not. Due to an unknown setup issue, it does not seem to render properly.
 
-### Does this render position changes?
+### Does this render position changes instead of just orientation changes?
 
 Not yet. There is a place in the code where that might be added in later.
 
