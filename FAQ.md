@@ -1,0 +1,23 @@
+## Does this work with the DK2?
+
+Yes; this package was explicitly designed for the DK2.
+
+## Does this still work with the DK1?
+
+Unfortunately not. Due to an undisclosed issue, it does not resolve.
+
+### Does this render position changes?
+
+Not yet. There is a place in the code where that might be added in later.
+
+### Does this render the Chromatic Abberation used in the Oculus Rift DK2?
+
+Not yet. There is a place in the code where that might be added in later.
+
+### Do I need to follow additional installation instructions prior to the build instructions?
+
+It doesn't appear so.
+
+### Can I install this to my system with catkin_make instead of just building it in the workspace?
+
+This hasn't been tested. Currently, the system has no special instructions for installing.
