@@ -5,6 +5,10 @@
     OS:    Ubuntu 14.04 LTS
     Oculus SDK Version: 0.5.0.1  
 
+### Does this need any other ROS packages?
+
+Yes; it needs [ros_ovr_sdk](https://github.com/OSUrobotics/ros_ovr_sdk).
+
 ### Does this work with the DK2?
 
 Yes; this package was explicitly designed for the DK2.
