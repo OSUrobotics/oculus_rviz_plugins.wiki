@@ -1,8 +1,9 @@
 ### What is the target platform for this?
 
-Hardware:    Oculus Rift DK2  
-ROS Version:    Indigo  
-OS:    Ubuntu 14.04 LTS  
+    Hardware:    Oculus Rift DK2  
+    ROS Version:    Indigo  
+    OS:    Ubuntu 14.04 LTS
+    Oculus SDK Version: 0.5.0.1  
 
 ### Does this work with the DK2?
 
