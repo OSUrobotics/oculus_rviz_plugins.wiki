@@ -1,5 +1,5 @@
 Welcome to the oculus_rviz_plugins wiki!
 
-[Setup](SETUP)
+[Setup](Setup Instructions)
 
 [Frequently Asked Questions](FAQ)
