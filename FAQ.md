@@ -1,4 +1,4 @@
-### What is the target platform for this?
+## What is the target platform for this?
 
     Hardware:    Oculus Rift DK2  
     ROS Version:    Indigo  
