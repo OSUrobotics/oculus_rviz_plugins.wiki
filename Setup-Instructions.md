@@ -26,15 +26,23 @@
 
 ### Startup Instructions:
 
-* Run roscore in the first workspace.
+* You will need to source 3 terminals with the workspace you've installed oculus_rviz_plugins and ros_ovr_sdk in.
+
+     `cd indigo_ws`
+
+     `source devel/setup.bash`
+
+* Run roscore in the first terminal
 
      `roscore`
 
 * Connect the Oculus DK2 and its camera to the computer. 
 
-* Start ovrd in the background in the third terminal. You should see it displaying an hmd count of 1.
+* Start ovrd in the background in the second terminal. ovrd is the driver for the Oculus Rift; for the Rift to be seen by rviz, you will need to run it. Fortunately, the driver itself is inside of a ROS package.
 
      `rosrun ros_ovr_sdk ovrd`
+
+* You should see it displaying an hmd count of 1.
 
      `...`
 
@@ -43,7 +51,7 @@
      `[TrackingManager] Broadcasting new HMD count = 1`
 
 
-* Run rosrun rviz rviz -l in the second terminal. The -l flag enables logging.
+* Next, run rosrun rviz rviz -l in the second terminal. The -l flag enables logging. It's optional, but can reveal useful information for debugging.
 
      `rosrun rviz rviz -l`
 
