@@ -5,6 +5,14 @@
     OS:    Ubuntu 14.04 LTS
     Oculus SDK Version: 0.5.0.1  
 
+# Do you have to run rviz in a special way?
+
+Yes; see [the startup instructions](https://github.com/OSUrobotics/oculus_rviz_plugins/wiki/Setup%20Instructions#startup-instructions)
+
+## Does this work with the PR2 surrogate?
+
+Yes! It's recently been tested for this capability at Oregon State University with a minimum of hassle.
+
 ### Does this need any other ROS packages?
 
 Yes; it needs [ros_ovr_sdk](https://github.com/OSUrobotics/ros_ovr_sdk).
