@@ -39,4 +39,4 @@ It doesn't appear so. If you have any doubts, consider running ConfigureDebian.s
 
 ### Can I install this to my system with catkin_make instead of just building it in the workspace?
 
-This hasn't been tested. Currently, the system has no special instructions for installing.
+This hasn't been tested. Currently, the system has no special instructions for installing (vs plain building)
